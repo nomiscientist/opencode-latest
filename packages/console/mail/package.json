@@ -14,6 +14,6 @@
     "./*": "./emails/templates/*"
   },
   "scripts": {
-    "dev": "email preview emails/templates"
+    "dev": "node init && email preview emails/templates"
   }
 }

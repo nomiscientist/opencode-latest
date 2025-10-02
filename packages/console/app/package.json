@@ -3,10 +3,10 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "dev": "vinxi dev --host 0.0.0.0",
-    "dev:remote": "VITE_AUTH_URL=https://auth.dev.opencode.ai bun sst shell --stage=dev bun dev",
-    "build": "vinxi build && ../../opencode/script/schema.ts ./.output/public/config.json",
-    "start": "vinxi start",
+    "dev": "node init && vinxi dev --host 0.0.0.0",
+    "dev:remote": "node init && VITE_AUTH_URL=https://auth.dev.opencode.ai bun sst shell --stage=dev bun dev",
+    "build": "node init && vinxi build && ../../opencode/script/schema.ts ./.output/public/config.json",
+    "start": "node init && vinxi start",
     "version": "0.14.0"
   },
   "dependencies": {

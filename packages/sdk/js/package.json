@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "build": "./script/build.ts"
+    "build": "node init && ./script/build.ts"
   },
   "exports": {
     ".": "./src/index.ts",
